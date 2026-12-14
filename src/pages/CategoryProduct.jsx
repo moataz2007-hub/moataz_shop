@@ -1,0 +1,281 @@
+
+/* eslint-disable react-hooks/set-state-in-effect */
+import axios from "axios";
+import { useEffect, useState } from "react";
+import { useNavigate, useParams, useSearchParams } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import Loading from "../assets/Loading4.webm";
+import { ChevronLeft, Package, TrendingUp } from "lucide-react";
+import ProductListView from "../components/ProductListView";
+import useSEO from "../hooks/useSEO";
+
+const CategoryProduct = () => {
+  const { t } = useTranslation();
+
+  const [searchData, setSearchData] = useState([]);
+  const [loading, setLoading] = useState(true);
+
+  const params = useParams();
+  const [searchParams] = useSearchParams();
+  const navigate = useNavigate();
+
+  const category = params.category || searchParams.get("category");
+
+  const categoryName = category
+    ?.split("-")
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .join(" ") || "";
+
+  const translatedCategory = category
+    ? t(`categories.${category}`, { defaultValue: categoryName })
+    : "";
+
+  useSEO({
+    title: translatedCategory
+      ? t("categoryPage.seoTitle", { category: translatedCategory })
+      : t("categoryPage.defaultSeoTitle"),
+    description: translatedCategory
+      ? t("categoryPage.seoDescription", { category: translatedCategory })
+      : t("categoryPage.defaultSeoDescription"),
+  });
+
+  const getFilterData = async () => {
+    try {
+      setLoading(true);
+
+      const res = await axios.get(
+        `https://dummyjson.com/products/category/${category}`
+      );
+
+      setSearchData(res.data.products || []);
+    } catch (error) {
+      console.error("Error fetching category products:", error);
+      setSearchData([]);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    if (category) {
+      getFilterData();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      setSearchData([]);
+      setLoading(false);
+    }
+  }, [category]);
+
+  if (loading) {
+    return (
+      <div
+        className="flex flex-col items-center justify-center h-screen bg-gradient-to-b from-white to-gray-100 dark:from-[#0a0a0a] dark:to-[#111]"
+        role="status"
+        aria-label={t("categoryPage.loadingLabel")}
+      >
+        <video
+          muted
+          autoPlay
+          loop
+          playsInline
+          aria-hidden="true"
+          className="w-40 mb-4"
+        >
+          <source src={Loading} type="video/webm" />
+        </video>
+
+        <p className="text-gray-600 dark:text-gray-400 animate-pulse">
+          {t("categoryPage.loading")}
+        </p>
+      </div>
+    );
+  }
+
+  if (searchData.length === 0) {
+    return (
+      <div className="min-h-screen bg-gradient-to-b from-white to-gray-100 dark:from-[#0a0a0a] dark:to-[#111] flex items-center justify-center px-4">
+        <div className="text-center" style={{ animation: "fadeInUp 0.5s ease-out" }}>
+          <div
+            className="inline-block p-6 mb-6 bg-gray-100 rounded-full dark:bg-gray-800"
+            aria-hidden="true"
+          >
+            <Package className="w-16 h-16 text-gray-400 dark:text-gray-600" />
+          </div>
+
+          <h1 className="mb-3 text-3xl font-bold text-gray-900 dark:text-white">
+            {t("categoryPage.emptyTitle")}
+          </h1>
+
+          <p className="max-w-md mx-auto mb-8 text-gray-600 dark:text-gray-400">
+            {t("categoryPage.emptyDescription")}
+          </p>
+
+          <button
+            onClick={() => navigate("/")}
+            className="flex items-center gap-2 px-8 py-3 mx-auto font-semibold text-white transition-all duration-200 rounded-lg bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700 hover:scale-105 active:scale-95"
+          >
+            <ChevronLeft className="w-5 h-5" aria-hidden="true" />
+            {t("categoryPage.backHome")}
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  const avgDiscount = Math.round(
+    searchData.reduce(
+      (sum, product) => sum + (product.discountPercentage || 0),
+      0
+    ) / searchData.length
+  );
+
+  const minPrice = Math.min(...searchData.map((product) => product.price));
+  const maxPrice = Math.max(...searchData.map((product) => product.price));
+
+  const topRated = Math.max(
+    ...searchData.map((product) => product.rating || 0)
+  ).toFixed(1);
+
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-white via-gray-50 to-white dark:from-[#0a0a0a] dark:via-[#0f0f0f] dark:to-[#0a0a0a]">
+      <div className="bg-gradient-to-r from-purple-600 via-pink-600 to-red-600 dark:from-purple-900 dark:via-pink-900 dark:to-red-900">
+        <div className="max-w-6xl px-4 py-8 mx-auto">
+          <button
+            onClick={() => navigate("/")}
+            aria-label={t("categoryPage.goBackLabel")}
+            className="flex items-center gap-2 px-4 py-2 mb-6 text-white transition-all duration-200 rounded-lg cursor-pointer bg-white/20 backdrop-blur-sm hover:bg-white/30 hover:scale-105 active:scale-95"
+            style={{ animation: "slideInLeft 0.4s ease-out" }}
+          >
+            <ChevronLeft className="w-5 h-5" aria-hidden="true" />
+            {t("categoryPage.backHome")}
+          </button>
+
+          <div style={{ animation: "fadeInUp 0.5s ease-out" }}>
+            <h1 className="mb-3 text-4xl font-black text-white capitalize md:text-5xl drop-shadow-lg">
+              {translatedCategory}
+            </h1>
+
+            <div className="flex items-center gap-3 text-white/90">
+              <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 backdrop-blur-sm">
+                <TrendingUp className="w-5 h-5" aria-hidden="true" />
+                <span className="font-semibold">
+                  {t("categoryPage.productsCount", {
+                    count: searchData.length,
+                  })}
+                </span>
+              </div>
+
+              <div className="hidden text-sm sm:block">
+                {t("categoryPage.exploreCollection")}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="max-w-6xl px-4 py-8 mx-auto">
+        <div
+          className="grid grid-cols-2 gap-4 mb-8 md:grid-cols-4"
+          style={{ animation: "fadeIn 0.6s ease-out 0.2s both" }}
+        >
+          {[
+            {
+              label: t("categoryPage.totalItems"),
+              value: searchData.length,
+            },
+            {
+              label: t("categoryPage.avgDiscount"),
+              value: `${avgDiscount}%`,
+              className: "text-green-600 dark:text-green-400",
+            },
+            {
+              label: t("categoryPage.priceRange"),
+              value: `$${minPrice} – $${maxPrice}`,
+            },
+            {
+              label: t("categoryPage.topRated"),
+              value: `★ ${topRated}`,
+              className: "text-yellow-600 dark:text-yellow-400",
+            },
+          ].map(({ label, value, className }) => (
+            <div
+              key={label}
+              className="p-4 transition-shadow bg-white shadow-sm dark:bg-gray-800 rounded-xl hover:shadow-md"
+            >
+              <p className="mb-1 text-sm text-gray-600 dark:text-gray-400">
+                {label}
+              </p>
+
+              <p
+                className={`text-2xl font-bold text-gray-900 dark:text-white ${className || ""}`}
+              >
+                {value}
+              </p>
+            </div>
+          ))}
+        </div>
+
+        <div
+          className="space-y-5"
+          role="list"
+          aria-label={t("categoryPage.productsListLabel", {
+            category: translatedCategory,
+          })}
+        >
+          {searchData.map((product, idx) => (
+            <div
+              key={product.id}
+              role="listitem"
+              style={{
+                animation: `slideInUp 0.4s ease-out ${idx * 0.05}s both`,
+              }}
+            >
+              <ProductListView product={product} />
+            </div>
+          ))}
+        </div>
+
+        <div
+          className="p-8 mt-12 text-center bg-gradient-to-r from-purple-600 to-pink-600 dark:from-purple-900 dark:to-pink-900 rounded-2xl"
+          style={{ animation: "fadeInUp 0.6s ease-out 0.4s both" }}
+        >
+          <h2 className="mb-3 text-2xl font-bold text-white">
+            {t("categoryPage.ctaTitle")}
+          </h2>
+
+          <p className="mb-6 text-white/90">
+            {t("categoryPage.ctaDescription")}
+          </p>
+
+          <button
+            onClick={() => navigate("/")}
+            className="px-8 py-3 font-semibold text-purple-600 transition-all duration-200 bg-white rounded-lg hover:bg-gray-100 hover:scale-105 active:scale-95"
+          >
+            {t("categoryPage.browseCategories")}
+          </button>
+        </div>
+      </div>
+
+      <style>{`
+        @keyframes fadeInUp {
+          from { opacity: 0; transform: translateY(30px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideInUp {
+          from { opacity: 0; transform: translateY(20px); }
+          to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideInLeft {
+          from { opacity: 0; transform: translateX(-20px); }
+          to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes fadeIn {
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+      `}</style>
+    </div>
+  );
+};
+
+export default CategoryProduct;

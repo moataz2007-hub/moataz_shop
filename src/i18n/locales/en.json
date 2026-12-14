@@ -1,0 +1,522 @@
+
+{
+  "navbar": {
+    "home": "Home",
+    "products": "Products",
+    "wishlist": "Wishlist",
+    "about": "About",
+    "policyHub": "Policy Hub",
+    "contact": "Contact",
+    "cart": "My Cart",
+    "language": "العربية",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode",
+    "skipToContent": "Skip to content",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "mobileMenu": "Mobile menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "goToWishlist": "Go to wishlist",
+    "items": "items",
+    "homeAriaLabel": "NovaShop home",
+    "switchToEnglish": "Switch to English",
+    "switchToArabic": "Switch to Arabic",
+    "english": "English",
+    "arabic": "العربية"
+  },
+  "home": {
+    "heroBanner": "Hero banner",
+    "newCollection": "New Collection 2026 🚀",
+    "heroTitle": "Elevate Your",
+    "heroHighlight": "Shopping Experience",
+    "heroDescription": "Premium products, smooth checkout, lightning fast delivery. Designed for modern shoppers who value quality and speed.",
+    "shopAllProducts": "Shop all products",
+    "shopNow": "Shop Now",
+    "exploreDeals": "Explore Deals",
+    "storeStatistics": "Store statistics",
+    "stats": {
+      "products": "Products",
+      "customers": "Customers",
+      "rating": "Rating"
+    },
+    "bannerAlt": "NovaShop — Premium products with fast delivery across India",
+    "fastDelivery": "Fast Delivery",
+    "deliveryLocation": "All over India",
+    "ratingAriaLabel": "Rated 4.9 out of 5 stars",
+    "seoTitle": "NovaShop – Premium Online Shopping | Best Deals in India",
+    "seoDescription": "Shop premium electronics, fashion, home essentials on NovaShop. Lightning-fast delivery across India, secure payments, easy returns. 50K+ happy customers.",
+    "seoSchemaName": "NovaShop — Home",
+    "seoSchemaDescription": "Shop premium electronics, fashion, home essentials and more on NovaShop. Fast delivery across India, secure payments, easy returns.",
+    "breadcrumb": "Home"
+  },
+  "categories": {
+    "all": "All"
+  },
+  "midBanner": {
+    "ariaLabel": "Smart Tech mid-page banner",
+    "badge": "TRENDING NOW",
+    "title": "Smart Tech",
+    "highlight": "Built for the Future",
+    "description": "Experience next-generation electronics with premium design, lightning performance and unbeatable value.",
+    "button": "Explore Products",
+    "exploreAriaLabel": "Explore all products",
+    "imageAlt": "Smart tech products — electronics at NovaShop"
+  },
+  "reviews": {
+    "heading": "What Our",
+    "highlight": "Customers Say",
+    "ariaLabel": "Customer reviews",
+    "ratingLabel": "{{rating}} out of 5 stars",
+    "roles": {
+      "verifiedBuyer": "Verified Buyer",
+      "happyCustomer": "Happy Customer",
+      "regularUser": "Regular User",
+      "madBuilder": "Mad Builder"
+    },
+    "messages": {
+      "review1": "Product quality is excellent and delivery was super fast. Definitely ordering again!",
+      "review2": "Customer support was very helpful and the product looks exactly like shown.",
+      "review3": "Value for money. UI of the website is smooth and checkout was easy.",
+      "review4": "Value for money. UI of the website is smooth and checkout was easy.",
+      "review5": "Value for money. UI of the website is smooth and checkout was easy.",
+      "review6": "Value for money. UI of the website is smooth and checkout was easy."
+    }
+  },
+  "useCases": {
+    "heading": "Shop by",
+    "highlight": "Use Case",
+    "explore": "Explore",
+    "items": {
+      "gaming": {
+        "title": "For Gaming",
+        "description": "High performance & low latency",
+        "ariaLabel": "Shop {{title}} — {{description}}"
+      },
+      "office": {
+        "title": "For Office",
+        "description": "Reliable & productivity focused",
+        "ariaLabel": "Shop {{title}} — {{description}}"
+      },
+      "students": {
+        "title": "For Students",
+        "description": "Affordable & everyday essentials",
+        "ariaLabel": "Shop {{title}} — {{description}}"
+      },
+      "home": {
+        "title": "For Home",
+        "description": "Smart & daily-use electronics",
+        "ariaLabel": "Shop {{title}} — {{description}}"
+      }
+    }
+  },
+  "breadcrumbs": {
+    "ariaLabel": "Breadcrumb",
+    "home": "Home",
+    "products": "Products"
+  },
+  "filters": {
+    "searchPlaceholder": "Search products...",
+    "category": "Category",
+    "brand": "Brand",
+    "priceRange": "Price Range",
+    "maximumPrice": "Maximum price",
+    "reset": "Reset Filters",
+    "allCategories": "All Categories",
+    "allBrands": "All Brands"
+  },
+  "footer": {
+    "homeAriaLabel": "NovaShop home",
+    "tagline": "Powering Your World with the Best in Shopping.",
+    "features": {
+      "quality": "Premium Quality",
+      "delivery": "Fast Delivery",
+      "prices": "Best Prices"
+    },
+    "customerServiceAriaLabel": "Customer service links",
+    "customerService": "Customer Service",
+    "services": {
+      "contact": "Contact Us",
+      "shipping": "Shipping & Returns",
+      "faqs": "FAQs",
+      "tracking": "Order Tracking",
+      "privacy": "Privacy Policy"
+    },
+    "followUs": "Follow Us",
+    "socialDescription": "Join our community for exclusive updates",
+    "followSocial": "Follow NovaShop on {{name}}",
+    "socialStats": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "twitter": "Twitter"
+    },
+    "newsletterTitle": "Stay in the Loop",
+    "newsletterDescription": "Subscribe to get special offers, free giveaways, and exclusive deals!",
+    "newsletterAriaLabel": "Newsletter subscription",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "Enter your email",
+    "subscribed": "Subscribed!",
+    "subscribe": "Subscribe Now",
+    "noSpam": "No spam, unsubscribe anytime",
+    "specialOffer": "Special Offer!",
+    "firstOrderOffer": "Get {{discount}} OFF on your first order",
+    "madeBy": "|| Made by Pawan",
+    "legalAriaLabel": "Legal links",
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookies": "Cookies"
+    },
+    "poweredBy": "Powered by Innovation"
+  },
+  "mobileFilters": {
+    "openFilters_one": "Open filters ({{count}} active)",
+    "openFilters_other": "Open filters ({{count}} active)",
+    "filters": "Filters",
+    "productFilters": "Product filters",
+    "activeFilters_one": "{{count}} active filter",
+    "activeFilters_other": "{{count}} active filters",
+    "closeFilters": "Close filters",
+    "search": "Search",
+    "clearSearch": "Clear search",
+    "resetAll": "Reset all filters",
+    "showResults": "Show Results"
+  },
+  "pagination": {
+    "navigation": "Pagination",
+    "previous": "Previous page",
+    "next": "Next page",
+    "goToPage": "Go to page {{page}}"
+  },
+  "productCard": {
+    "off": "OFF",
+    "removedFromWishlist": "Removed from wishlist",
+    "addedToWishlist": "Added to wishlist ❤️",
+    "addedToCart": "Added to cart! 🛒",
+    "removeFromWishlist": "Remove {{title}} from wishlist",
+    "addToWishlist": "Add {{title}} to wishlist",
+    "viewProduct": "View {{title}}",
+    "rating": "Rating: {{rating}} out of 5",
+    "originalPrice": "Original price",
+    "outOfStockLabel": "{{title}} is out of stock",
+    "addToCartLabel": "Add {{title}} to cart",
+    "outOfStock": "Out of Stock",
+    "addToCart": "Add to Cart"
+  },
+  "productList": {
+    "off": "OFF",
+    "freeDelivery": "FREE delivery",
+    "deliveryDate": "Fri, 18 Apr",
+    "fastestDelivery": "Or fastest delivery",
+    "tomorrow": "Tomorrow, 17 Apr",
+    "outOfStock": "Out of Stock",
+    "addToCart": "Add to Cart",
+    "outOfStockLabel": "{{title}} is out of stock",
+    "addToCartLabel": "Add {{title}} to cart",
+    "addedToCart": "Added to cart! 🛒"
+  },
+  "cartContext": {
+    "quantityIncreased": "Product quantity increased!",
+    "quantityDecreased": "Quantity decreased!",
+    "added": "Product added to cart!",
+    "deleted": "Product removed from cart!"
+  },
+  "products": {
+    "fetchError": "Failed to load products. Please try again."
+  },
+  "about": {
+    "seoTitle": "About NovaShop — Our Story, Mission & Team",
+    "seoDescription": "Learn about NovaShop — India's premium online shopping destination with 10K+ products, 50K+ happy customers and 4.9 star ratings.",
+    "title": "About",
+    "introBefore": "Welcome to",
+    "introAfter": "— your one-stop destination for the latest electronics. From cutting-edge gadgets to must-have accessories, we power up your tech life with premium products and unbeatable service.",
+    "mission": {
+      "title": "Our Mission",
+      "text": "Make innovative technology accessible to everyone. We connect people with tools they need to thrive in a digital world — at competitive prices, delivered with care."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "text": "A future where technology elevates everyday life. NovaShop stays ahead of the curve with practical, modern and affordable tech solutions for everyone."
+    },
+    "whyChoose": "Why Choose NovaShop?",
+    "whyUs": {
+      "quality": "Top-quality products from trusted brands",
+      "shipping": "Lightning-fast and secure shipping",
+      "support": "Reliable and friendly customer support",
+      "returns": "Easy returns & hassle-free experience"
+    },
+    "stats": {
+      "products": "Products",
+      "customers": "Happy Customers",
+      "rating": "Avg. Rating"
+    },
+    "ctaTitle": "Join the NovaShop Family",
+    "ctaDescription": "Whether you're a tech enthusiast or just exploring — there's something for everyone.",
+    "ctaButton": "Start Shopping"
+  },
+  "cart": {
+    "promos": {
+      "save10": "$10 Off",
+      "save20": "$20 Off on $200+",
+      "first15": "15% Off First Order"
+    },
+    "invalidPromo": "Invalid promo code",
+    "minimumOrder": "Minimum order of ${{amount}} required",
+    "promoApplied": "Promo applied! You saved ${{amount}} 🎉",
+    "promoRemoved": "Promo code removed",
+    "deliverySaved": "Delivery information saved ✅",
+    "fillRequired": "Please fill all required fields",
+    "saveDeliveryFirst": "Save Delivery Info First",
+    "orderPlaced": "Order placed successfully! 🎉",
+    "orderPlacedTitle": "Order Placed!",
+    "thankYou": "Thank you",
+    "customer": "Customer",
+    "redirecting": "Redirecting to products...",
+    "emptyImageAlt": "Empty shopping cart illustration",
+    "emptyTitle": "Your Cart is Empty",
+    "emptyDescription": "Looks like you haven't added anything yet",
+    "startShopping": "Start Shopping",
+    "title": "Shopping Cart",
+    "items_one": "{{count}} item",
+    "items_other": "{{count}} items",
+    "itemsLabel_one": "Item ({{count}})",
+    "itemsLabel_other": "Items ({{count}})",
+    "continueShopping": "← Continue Shopping",
+    "completeOrderSoon": "Complete your order soon!",
+    "addMoreForShipping": "Add",
+    "freeShipping": "more for FREE shipping!",
+    "removeItem": "Remove item",
+    "decreaseQuantity": "Decrease quantity",
+    "increaseQuantity": "Increase quantity",
+    "subtotal": "Subtotal",
+    "availableOffers": "Available Offers",
+    "apply": "Apply",
+    "orderSummary": "Order Summary",
+    "delivery": "Delivery",
+    "free": "FREE",
+    "handling": "Handling",
+    "tax": "Tax ({{percent}}%)",
+    "removePromo": "Remove promo code",
+    "total": "Total",
+    "youSaved": "You saved ${{amount}}!",
+    "promoPlaceholder": "Promo code",
+    "secureCheckout": "Secure Checkout →",
+    "secure": "Secure",
+    "fastDelivery": "Fast Delivery",
+    "deliveryInfo": "Delivery Info",
+    "saved": "Saved",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Enter your full name",
+    "phone": "Phone Number *",
+    "phonePlaceholder": "+91 XXXXX XXXXX",
+    "streetAddress": "Street Address *",
+    "addressPlaceholder": "123 Main St",
+    "city": "City *",
+    "cityPlaceholder": "Delhi",
+    "zipCode": "ZIP *",
+    "zipPlaceholder": "110001",
+    "updateInfo": "Update Info",
+    "saveInfo": "Save Info",
+    "clear": "Clear",
+    "errors": {
+      "fullName": "Full name is required",
+      "phone": "Valid phone number required",
+      "address": "Address is required",
+      "city": "City is required",
+      "zipCode": "ZIP code is required"
+    }
+  },
+  "categoryPage": {
+    "seoTitle": "{{category}} Products — NovaShop",
+    "seoDescription": "Explore {{category}} products at NovaShop. Discover great deals and shop your favorites.",
+    "defaultSeoTitle": "Shop Categories — NovaShop",
+    "defaultSeoDescription": "Explore our product categories and discover your favorite products.",
+    "loadingLabel": "Loading category products",
+    "loading": "Loading products...",
+    "emptyTitle": "No Products Found",
+    "emptyDescription": "There are currently no products available in this category. Please explore other categories.",
+    "backHome": "Back to Home",
+    "goBackLabel": "Go back to home page",
+    "productsCount_one": "{{count}} Product",
+    "productsCount_other": "{{count}} Products",
+    "exploreCollection": "Explore our collection",
+    "totalItems": "Total Products",
+    "avgDiscount": "Average Discount",
+    "priceRange": "Price Range",
+    "topRated": "Top Rating",
+    "productsListLabel": "{{category}} products list",
+    "ctaTitle": "Discover More Products",
+    "ctaDescription": "Explore our other categories and find more products you'll love.",
+    "browseCategories": "Browse Categories"
+  },
+  "contact": {
+    "seoTitle": "Contact NovaShop — Customer Support & Help",
+    "seoDescription": "Get in touch with NovaShop support. We are available 24/7 for order tracking, returns, shipping queries and more.",
+    "title": "Get in",
+    "titleHighlight": "Touch",
+    "subtitle": "Have a question or feedback? We'd love to hear from you.",
+    "info": {
+      "ariaLabel": "Contact information",
+      "description": "We're here to help you with any questions about our products and services.",
+      "address": "Address",
+      "email": "Email",
+      "phone": "Phone"
+    },
+    "responseTime": {
+      "title": "Typically replies within",
+      "value": "2–4 business hours"
+    },
+    "form": {
+      "title": "Send us a message",
+      "ariaLabel": "Contact form",
+      "name": "Your Name *",
+      "namePlaceholder": "Pawan Tripathi",
+      "email": "Email Address *",
+      "emailPlaceholder": "you@example.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "How can we help?",
+      "message": "Message *",
+      "messagePlaceholder": "Tell us what's on your mind...",
+      "sending": "Sending...",
+      "submit": "Send Message 🚀"
+    },
+    "errors": {
+      "name": "Name is required",
+      "email": "Valid email is required",
+      "message": "Message is required"
+    },
+    "success": "Message sent successfully! We'll get back to you soon. 🚀"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "description": "Oops! The page you're looking for doesn't exist or has been moved. Let's get you back on track.",
+    "goHome": "Go Home",
+    "browseProducts": "Browse Products"
+  },
+  "policyHub": {
+    "seoTitle": "Legal & Policy Information — NovaShop",
+    "seoDescription": "Read NovaShop's Terms & Conditions, Privacy Policy, Shipping Policy, Return & Refund Policy and FAQs.",
+    "title": "Legal & Policy",
+    "titleHighlight": "Information",
+    "subtitle": "Transparency, trust & customer-first commitment",
+    "tabsAriaLabel": "Policy sections",
+    "tabs": {
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "shipping": "Shipping Policy",
+      "returns": "Return & Refund Policy",
+      "faq": "FAQs"
+    },
+    "content": {
+      "terms": "Welcome to NovaShop. By accessing or using our website, you agree to comply with and be bound by these Terms & Conditions. These terms govern your use of our services, products, and content.\n\n• All product prices, descriptions, and availability are subject to change without prior notice.\n• Unauthorized use, duplication, or resale of our content is strictly prohibited.\n• We reserve the right to suspend or terminate accounts found violating policies.\n\nUsing this website signifies your acceptance of these terms.",
+      "privacy": "Your privacy matters to us. We are committed to protecting your personal data and ensuring transparency in how it is used.\n\n• We collect basic information such as name, email, phone number, and address solely for order processing and customer support.\n• Your data is never sold, rented, or shared with third parties without consent.\n• Secure encryption and industry-standard protection methods are used.\n\nYou can request data removal or modification at any time.",
+      "shipping": "We aim to deliver your orders quickly and safely.\n\n• Orders are processed within 24–48 working hours.\n• Standard delivery time ranges from 3–7 business days.\n• Tracking details are shared via email and SMS once shipped.\n• Delays may occur due to unforeseen circumstances or remote locations.\n\nFree shipping is available on selected orders.",
+      "returns": "Customer satisfaction is our priority.\n\n• Returns are accepted within 7 days of product delivery.\n• Items must be unused, undamaged, and in original packaging.\n• Refunds are processed within 5–7 business days after inspection.\n• Certain products may not be eligible for return due to hygiene or usage reasons.\n\nPlease contact support before initiating a return.",
+      "faq": "Q: Do you offer Cash on Delivery?\nA: Yes, COD is available on selected products.\n\nQ: How can I track my order?\nA: Tracking information is sent via email after shipping.\n\nQ: How do I contact customer support?\nA: Reach us through email or phone mentioned below."
+    },
+    "contact": {
+      "title": "Need more help? Contact our support team"
+    }
+  },
+  "productsPage": {
+    "seoTitle": "All Products — NovaShop | Electronics, Fashion & More",
+    "seoDescription": "Browse 10,000+ premium products on NovaShop. Filter by category, brand and price. Fast delivery across India.",
+    "title": "All Products",
+    "productsFound_one": "{{count}} product found",
+    "productsFound_other": "{{count}} products found",
+    "clearFilters": "Clear filters ({{count}})",
+    "sortLabel": "Sort products",
+    "sort": {
+      "default": "Sort: Default",
+      "priceLow": "Price: Low → High",
+      "priceHigh": "Price: High → Low",
+      "rating": "Top Rated",
+      "discount": "Best Discount"
+    },
+    "loading": "Loading products...",
+    "showing": "Showing",
+    "of": "of",
+    "noProducts": "No products match your filters.",
+    "clearFiltersButton": "Clear filters"
+  },
+  "singleProduct": {
+    "seoTitle": "Product — NovaShop",
+    "seoDescription": "Shop premium products at NovaShop.",
+    "productNotFound": "Product not found.",
+    "loadingProduct": "Loading product...",
+    "backToProducts": "Back to Products",
+    "removedFromWishlist": "Removed from wishlist",
+    "addedToWishlist": "Added to wishlist ❤️",
+    "linkCopied": "Link copied to clipboard!",
+    "copyFailed": "Could not copy the link.",
+    "productImageAlt": "{{title}} — image {{current}} of {{total}}",
+    "off": "OFF",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "productImageThumbnails": "Product image thumbnails",
+    "viewImage": "View image {{number}}",
+    "ratingLabel": "Rating: {{rating}} out of 5",
+    "reviews": "reviews",
+    "originalPrice": "Original price ${{price}}",
+    "save": "Save",
+    "inStock": "✓ In Stock ({{count}} available)",
+    "outOfStock": "✗ Out of Stock",
+    "decreaseQuantity": "Decrease quantity",
+    "increaseQuantity": "Increase quantity",
+    "quantity": "Quantity: {{count}}",
+    "addedToCart": "Added to cart! 🛒",
+    "addProductToCart": "Add {{title}} to cart",
+    "addToCart": "Add to Cart",
+    "removeFromWishlist": "Remove from wishlist",
+    "addToWishlist": "Add to wishlist",
+    "wishlisted": "Wishlisted",
+    "wishlist": "Wishlist",
+    "shareProduct": "Share this product",
+    "share": "Share",
+    "securePayment": "Secure Payment",
+    "fastDelivery": "Fast Delivery",
+    "easyReturns": "Easy Returns",
+    "customer": "Customer",
+    "noReviews": "No reviews yet.",
+    "tabs": {
+      "description": "Description",
+      "reviews": "Reviews",
+      "specs": "Specifications"
+    },
+    "specs": {
+      "category": "Category",
+      "brand": "Brand",
+      "sku": "SKU",
+      "weight": "Weight",
+      "dimensions": "Dimensions",
+      "warranty": "Warranty",
+      "shipping": "Shipping",
+      "returnPolicy": "Return Policy",
+      "minOrderQty": "Min Order Qty"
+    }
+  },
+  "wishlist": {
+    "loading": "Loading wishlist...",
+    "title": "My Wishlist",
+    "itemsSaved_one": "{{count}} item saved",
+    "itemsSaved_other": "{{count}} items saved",
+    "addAllToCart": "Add All to Cart",
+    "clearAll": "Clear All",
+    "emptyTitle": "Your wishlist is empty",
+    "emptyDescription": "Click the",
+    "heartIcon": "heart icon",
+    "emptyDescriptionEnd": "on any product card to save it here.",
+    "emptyHint": "You can add products from the Products page or any product detail page.",
+    "browseProducts": "Browse Products",
+    "removed": "Removed from wishlist",
+    "cleared": "Wishlist cleared",
+    "addedToCart": "Added to cart! 🛒",
+    "allAddedToCart": "{{count}} items added to cart! 🛒",
+    "off": "OFF",
+    "remove": "Remove",
+    "outOfStock": "Out of Stock",
+    "addToCart": "Add to Cart"
+  }
+}
